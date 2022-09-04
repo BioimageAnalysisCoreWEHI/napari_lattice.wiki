@@ -38,6 +38,11 @@ Alternatively, if you'd like to install latest version of the napari_lattice plu
 
         pip install git+https://github.com/BioimageAnalysisCoreWEHI/napari_lattice.git
 
+**********
+Once installed, just [start napari](https://napari-staging-site.github.io/tutorials/fundamentals/getting_started.html#command-line-usage) and the plugin should be under "Plugins" tab
+
+Note that channels and timepoints start from 0.
+
 
 
 ## **File compatibility**
