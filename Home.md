@@ -44,7 +44,7 @@ Once installed, just [start napari](https://napari-staging-site.github.io/tutori
 Note that channels and timepoints start from 0.
 
 
-### Saving Images
+## Saving Images
 
 `h5`: Please note that the h5 file generated from this plugin is the [BigDataViewer h5 file](https://imagej.net/plugins/bdv/#opening-a-dataset). Each h5 file will have an xml file associated with it. The reason to choose this h5 file format is to enable compatibility with BigDataViewer and BigStitcher in Fiji which are optimized for reading large datasets. If either of these plugins are installed in Fiji, you can just drag and drop the h5 file or go to the link above to see other options to open [h5 files in Fiji](https://imagej.net/plugins/bdv/#opening-a-dataset). 
 Note: You can resave your raw `czi` data to h5 without deskewing. BigStitcher can display the data as deskewed by reading the transformations from the xml file. Refer to this [notebook for more info](https://github.com/BioimageAnalysisCoreWEHI/napari_lattice/blob/master/notebooks/save_bigdataviewer_h5_affine_transform.ipynb).
