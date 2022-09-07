@@ -24,21 +24,19 @@ The sections on the right menu will go into details about the plugin features.
 
     If this version doesn't work, try `pyopencl‑2021.2.9+cl12‑cp39‑cp39‑win_amd64.whl`
 
-4. You need to install [napari](https://pypi.org/project/napari/) first. Once napari is installed, type 
-napari in the terminal and press Enter. This will bring up the napari viewer.
+   
+4. If you have an NVIDIA graphics card, you can accelerate deconvolution by installing Talley Lamberts' highly optimised `pycudadecon` library.
 
-  You can find napari-lattice by going to Plugins -> Install/Uninstall Plugins, and typing "lattice" into the search bar.
+        conda install -c conda-forge pycudadecon
+
+   Check the [pycudadecon github page](https://github.com/tlambert03/pycudadecon)  if you're having trouble with installation.
+
+5. Install [napari](https://pypi.org/project/napari/). Once napari is installed, type napari in the terminal and press Enter. This will bring up the napari viewer. You can find napari-lattice by going to Plugins -> Install/Uninstall Plugins, and typing "lattice" into the search bar.
 
 ![installation](https://github.com/BioimageAnalysisCoreWEHI/napari_lattice/blob/master/resources/installation.jpg)
 
 Once napari-lattice pops up under "Available Plugins", click the install button on the far right. Installation may take a while. Once its complete, you may have to restart napari by closing and reopening it again. It should be available as an option under Plugins upon restarting napari.
 
-   
-5. If you have an NVIDIA graphics card, you can accelerate deconvolution by installing Talley Lamberts' highly optimised `pycudadecon` library.
-
-        conda install -c conda-forge pycudadecon
-
-Check the [pycudadecon github page](https://github.com/tlambert03/pycudadecon)  if you're having trouble with installation.
 
 **************
 
