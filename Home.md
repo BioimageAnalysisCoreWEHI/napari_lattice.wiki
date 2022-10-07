@@ -5,6 +5,7 @@ The sections on the right menu will go into details about the plugin features.
 
 ## **Installation**
 
+### **Configuring the environment**
 
 1. Use a conda environment for installation. You will need [Anaconda Navigator](https://www.anaconda.com/products/individual) or a lighter version [Miniconda](https://docs.conda.io/en/latest/miniconda.html) installed. Click on the Anaconda prompt or terminal and create an environment first:
 
@@ -35,7 +36,22 @@ The sections on the right menu will go into details about the plugin features.
 
         conda install -c conda-forge napari
 
-Once napari is installed, type napari in the terminal and press Enter. This will bring up the napari viewer. You can find napari-lattice by going to Plugins -> Install/Uninstall Plugins, and typing "lattice" into the search bar.
+Alternatively, you can combine steps 3-4 by typing:
+
+        conda install -c conda-forge pyopencl pycudadecon napari
+
+Once napari is installed, type napari in the terminal and press Enter. This will bring up the napari viewer.
+
+### **Installing napari-lattice**
+
+There are two ways:
+
+* You can use `pip`: 
+
+        pip install napari-lattice
+**OR**
+
+* You can install from within napari. You can install napari-lattice by going to Plugins -> Install/Uninstall Plugins, and typing "lattice" into the search bar.
 
 ![installation](https://github.com/BioimageAnalysisCoreWEHI/napari_lattice/blob/master/resources/installation.jpg)
 
