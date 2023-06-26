@@ -25,6 +25,7 @@ The sections on the right menu will go into details about the plugin features.
 
     If this version doesn't work, try `pyopencl‑2021.2.9+cl12‑cp39‑cp39‑win_amd64.whl`
 
+Note: If you want to use the CPU only instead of GPU, then please follow instructions [here](https://github.com/clEsperanto/pyclesperanto_prototype#computing-on-central-processing-units-cpus) to configure it based on your operating system.
    
 4. If you have an NVIDIA graphics card, you can enable fast deconvolution by installing Talley Lamberts' highly optimised `pycudadecon` library.
 
