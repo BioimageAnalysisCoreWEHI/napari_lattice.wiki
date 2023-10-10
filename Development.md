@@ -1,5 +1,19 @@
 *Note, this applies to the Pydantic version of the codebase (https://github.com/BioimageAnalysisCoreWEHI/napari_lattice/pull/47)*
 
+# Structure
+The repo is divided into two python packages: `core` (the core processing and CLI) and `plugin` (the Napari GUI).
+Within each directory is:
+* The python package
+* `pyproject.toml`, the package metadata, and 
+* `tests/`, which contains the tests
+
+# Installation
+
+From the repository root:
+```bash
+pip install -e core -e plugin
+```
+
 # Technologies
 
 ## Pydantic
@@ -31,3 +45,10 @@ Whenever a new parameter is added, the following components need to be updated:
 * Define the new processing logic in `core/lls_core/models/lattice_data.py`
 
 An example of this can be found in this commit: https://github.com/BioimageAnalysisCoreWEHI/napari_lattice/pull/47/commits/16b28fec307f19e73b8d55e677621082037b2710.
+
+# Testing
+
+The tests are run using [pytest](https://docs.pytest.org/en/7.4.x/).
+To install the testing dependencies, use `pip install -e 'core[testing]' -e 'plugin[testing]'`
+Since there are two separate packages, you will have to specify the location of each test directory.
+To run all the tests, use `pytest core/tests/ plugin/tests` from the root directory.
